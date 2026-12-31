@@ -1,5 +1,5 @@
 /*
- * Kora mini-app component library v1 (design doc §8.2, §8.3). Loaded via https://lib.mika.local/1/mika-ui.js.
+ * ATLAS mini-app component library v1 (design doc §8.2, §8.3). Loaded via https://lib.mika.local/1/mika-ui.js.
  * Plain JS custom elements: no network requests, no external libraries, no build step. Row values are always inserted as text (textContent), never HTML.
  *
  * ---- Bridge wire protocol (implemented on the native side) ----
@@ -131,10 +131,10 @@
     undo: 'Undo this',
     undone: 'Undone',
     empty: 'No data yet',
-    byMika: 'Added by Kora',
+    byMika: 'Added by ATLAS',
     auto: 'Added automatically',
     imported: 'Imported',
-    asked: 'Sent to Kora',
+    asked: 'Sent to ATLAS',
     loadFailed: "Couldn't load",
     failed: 'Failed',
     chooseFile: 'Choose file',
@@ -143,7 +143,7 @@
     nextMonth: 'Next month',
     done: 'Done',
     cannotRun: "This phone can't run scripts",
-    needsTap: 'Tap a button to hand this to Kora',
+    needsTap: 'Tap a button to hand this to ATLAS',
     busy: 'Still working on the last one, try again in a moment',
     aiTimeout: 'No answer in time, please try again',
   };
@@ -1126,7 +1126,7 @@
       var action = s.actions[name];
       var b = el('button', 'mk-ask');
       b.type = 'button';
-      b.appendChild(el('span', 'mk-ask-mark', 'Kora'));
+      b.appendChild(el('span', 'mk-ask-mark', 'ATLAS'));
       b.appendChild(el('span', 'mk-ask-title', (action && action.title) || name));
       b.addEventListener('click', function () {
         var params;

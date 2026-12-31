@@ -21,7 +21,7 @@ Starting with Android 16 (SDK 36), some apps declare functions that can be calle
 - If `cmd app_function` doesn't exist or returns an empty list, the phone is below Android 16 or the app doesn't expose any functions—switch directly to the UI instead of retrying different syntax.
 - Always pass the full function id (including package name and `#`), and match parameter names and types to the description.
 - Functions run purely in the background with no visual change on screen; don't re-run one just because the UI didn't move.
-- Never call functions on an app the user has blocked Kora from accessing.
+- Never call functions on an app the user has blocked ATLAS from accessing.
 
 ## How to Verify (Evidence)
 

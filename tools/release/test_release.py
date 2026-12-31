@@ -30,8 +30,8 @@ class ReleaseTest(unittest.TestCase):
         self.assertEqual(release.next_version("1.2.9"), "1.2.10")
 
     def test_parse_badging_and_certs(self):
-        badging = "package: name='com.kora.agent' versionCode='56' versionName='0.1.55' platformBuildVersionName='16'"
-        self.assertEqual(release.parse_badging(badging), {"package": "com.kora.agent", "code": 56, "name": "0.1.55"})
+        badging = "package: name='com.atlas.agent' versionCode='56' versionName='0.1.55' platformBuildVersionName='16'"
+        self.assertEqual(release.parse_badging(badging), {"package": "com.atlas.agent", "code": 56, "name": "0.1.55"})
         certs = "Signer #1 certificate DN: CN=Mika\nSigner #1 certificate SHA-256 digest: " + "a" * 64 + "\n"
         self.assertEqual(release.parse_certs(certs), ["a" * 64])
 

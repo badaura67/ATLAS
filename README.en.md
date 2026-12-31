@@ -1,3 +1,3 @@
-# Kora
+# ATLAS
 
-See [README.md](README.md) for full documentation (Kora is fully English by default).
+See [README.md](README.md) for full documentation (ATLAS is fully English by default).

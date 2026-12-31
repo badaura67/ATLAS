@@ -1,9 +1,0 @@
-package com.kora.agent.frontdesk
-
-import com.kora.agent.core.frontdesk.DeskWords
-
-/** 测试用:什么原话都认,原样交出(测的不是核对的时候用)。 */
-object AnyWords : DeskWords {
-    override fun said(fragment: String): String = fragment
-    override fun saidNow(fragment: String): String = fragment
-}

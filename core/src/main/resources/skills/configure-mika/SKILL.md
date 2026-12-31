@@ -1,7 +1,7 @@
 ---
 name: configure-mika
-display: Change Kora's Settings
-description: View and update Kora's own settings when the user asks; excludes models, API keys, and deleting data
+display: Change ATLAS's Settings
+description: View and update ATLAS's own settings when the user asks; excludes models, API keys, and deleting data
 aliases: ["configure yourself", "change your settings", "go faster", "unmute", "change appearance"]
 terms: ["settings", "config", "configure", "faster", "slower", "mute", "unmute", "appearance", "dark mode", "light mode", "pill", "capsule"]
 ---

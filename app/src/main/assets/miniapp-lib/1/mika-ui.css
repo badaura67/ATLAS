@@ -1,5 +1,5 @@
 /*
- * Styles for Kora mini-app component library v1 (design doc §8.2).
+ * Styles for ATLAS mini-app component library v1 (design doc §8.2).
  * Colors, fonts, and border radius read --mika-bg/--mika-fg/--mika-accent/--mika-radius/--mika-font injected by the host on :root;
  * defaults below apply when not injected, following prefers-color-scheme for light/dark mode. No network fonts or images are loaded.
  * Components only use the --mk-* layer so host variables always take precedence. Base page styles use :where() so page CSS overrides them cleanly.
@@ -332,7 +332,7 @@ button:disabled { cursor: default; opacity: 0.6; }
 .mk-run { min-height: 44px; }
 .mk-run-why { margin-left: 10px; font-size: 0.8125rem; opacity: 0.7; }
 
-/* Ask Kora button */
+/* Ask ATLAS button */
 .mk-ask {
   display: inline-flex;
   align-items: center;

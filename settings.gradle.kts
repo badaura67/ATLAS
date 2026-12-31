@@ -23,5 +23,5 @@ dependencyResolutionManagement {
         if (!ci) maven(gcs)
     }
 }
-rootProject.name = "Kora"
+rootProject.name = "ATLAS"
 include(":core", ":app")

@@ -25,9 +25,9 @@ Requirements:
   - Opening a browser, tapping the address bar, typing, tapping search → write "open <link>" or "search on <site>"; the actual link/keywords come from the request and are not saved in the demonstration.
   - Tapping an input box, typing, submitting → combine into one step: "enter <text> and submit".
 - Keep only what decides the outcome: entry points, specific buttons, options, criteria, and when to stop. Leave out waiting on the same screen, repeated scrolling, and pointless backs.
-- You are given the folded route; lines starting with `Omitted via Kora direct actions:` list manual steps omitted because Kora can jump there directly — use them only for context, never write them back into the skill.
+- You are given the folded route; lines starting with `Omitted via ATLAS direct actions:` list manual steps omitted because ATLAS can jump there directly — use them only for context, never write them back into the skill.
 - Label each fact's source: observed, explained by the user, or inferred. Anything not in the summary may only be written as inferred, and sparingly.
 - Do not claim an entry point does not exist just because this run did not visit it.
-- Never write passwords, verification codes, or card numbers, and never claim Kora has already tested the skill successfully.
+- Never write passwords, verification codes, or card numbers, and never claim ATLAS has already tested the skill successfully.
 - Under `## When to stop and hand over`, explicitly note: if the entry point or preconditions are not visible on the current screen, stop applying this skill and fall back to normal observation and asking the user. Hand payment, sending, and placing orders over to the user.
 - Do not wrap tool names in backticks.

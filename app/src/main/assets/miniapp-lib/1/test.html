@@ -58,7 +58,7 @@
       },
     };
 
-    // Rows per table; _source covers user, Kora, and feed; one note contains HTML that must render verbatim as text
+    // Rows per table; _source covers user, ATLAS, and feed; one note contains HTML that must render verbatim as text
     var DB = {
       entries: [
         { _id: 1, _created: now - 9 * DAY, _updated: now - 9 * DAY, _source: 'user', amount: 3200, category: 'Food', note: 'Lunch', at: now - 9 * DAY },
@@ -268,8 +268,8 @@
       document.documentElement.lang = 'en';
       window.mikaStrings = {
         submit: 'Submit', saved: 'Saved', delete: 'Delete', confirmDelete: 'Delete?', deleted: 'Deleted',
-        undo: 'Undo this', undone: 'Undone', empty: 'No data yet', byMika: 'Added by Kora', auto: 'Added automatically',
-        imported: 'Imported', asked: 'Sent to Kora', loadFailed: "Couldn't load", failed: 'Failed', chooseFile: 'Choose file',
+        undo: 'Undo this', undone: 'Undone', empty: 'No data yet', byMika: 'Added by ATLAS', auto: 'Added automatically',
+        imported: 'Imported', asked: 'Sent to ATLAS', loadFailed: "Couldn't load", failed: 'Failed', chooseFile: 'Choose file',
         other: 'Other', prevMonth: 'Previous month', nextMonth: 'Next month', done: 'Done', cannotRun: "This phone can't run scripts",
       };
       var dark = matchMedia('(prefers-color-scheme: dark)').matches;
@@ -413,13 +413,13 @@
         check($('mika-stat[label="Open to-dos"] .mk-stat-value').textContent === '3', 'open to-dos stat refreshed');
       });
     }).then(function () {
-      // Kora-authored row in list: tap badge -> undo this (undo by row)
+      // ATLAS-authored row in list: tap badge -> undo this (undo by row)
       var badge = Array.prototype.filter.call(document.querySelectorAll('#list mika-source-badge'), function (b) { return b.getAttribute('source') === 'mika:r42'; })[0];
       check(badge.getAttribute('table') === 'entries' && badge.getAttribute('row') === '3', 'badge knows table and row');
       badge.querySelector('.mk-badge').click();
       badge.querySelector('.mk-link').click();
       return wait(300).then(function () {
-        check(rows() === 5, 'undo removed the Kora row, got ' + rows());
+        check(rows() === 5, 'undo removed the ATLAS row, got ' + rows());
         check(document.getElementById('list').textContent.indexOf('Headphones') < 0, 'Headphones row gone');
       });
     }).then(function () {

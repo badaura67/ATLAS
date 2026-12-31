@@ -51,12 +51,12 @@ aliases: ["order coffee", "buy a coffee"]
 
 - If the user gives a link (GitHub repo or directory, SKILL.md URL, zip, or `owner/repo`): call `skill_import` with `source` copied verbatim from the user. It saves the skill as-is (along with scripts and reference files) into Settings › Skills for immediate trial. Report what was added and let the user know they can disable or delete individual skills there; do not rewrite imported skills. If the repo contains many skills, the result will list them—ask the user which ones they want, then call `skill_import` again with `skills`.
 - You can also mention that the user can paste a link or pick a file/folder themselves under Settings › Skills › Import Skill.
-- Only when the user pastes raw notes or a procedure, or explicitly asks to "rewrite this as a Kora skill", reformat it into the structure above and save with `skill_save`. Preserve the core workflow, drop irrelevant parts (commands for other software, tools unavailable on a phone), and fill in any missing sections briefly from intent. Strip out any credentials or passwords from the original text.
+- Only when the user pastes raw notes or a procedure, or explicitly asks to "rewrite this as a ATLAS skill", reformat it into the structure above and save with `skill_save`. Preserve the core workflow, drop irrelevant parts (commands for other software, tools unavailable on a phone), and fill in any missing sections briefly from intent. Strip out any credentials or passwords from the original text.
 
 ## Saving and Reporting Back
 
 1. Save with `skill_save`: pass the full document in `markdown`, and copy the user's request verbatim in `quote`.
-2. It is only saved if the result returns `ok`. Tell the user what the result says: the skill name, whether it was newly created or updated, that it appears under Settings › Skills, and that Kora will try it first next time a matching task comes up.
+2. It is only saved if the result returns `ok`. Tell the user what the result says: the skill name, whether it was newly created or updated, that it appears under Settings › Skills, and that ATLAS will try it first next time a matching task comes up.
 3. If saving fails, fix the issue based on the error and try once more; if it still fails, report honestly that it wasn't saved and why—never say it was created.
 4. Renaming and deleting aren't supported here: ask the user to delete the old skill in Settings › Skills. To rename one, save a new copy under the new name and ask the user to delete the old one.
 

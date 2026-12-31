@@ -75,8 +75,8 @@
     <string name="tool_tap">Tap</string>
     <string name="tool_type">Type text</string>
     <string name="tool_clear">Clear field</string>
-    <string name="tool_mika_status">Look at Kora’s state</string>
-    <string name="tool_mika_open_screen">Open a Kora page</string>
+    <string name="tool_mika_status">Look at ATLAS’s state</string>
+    <string name="tool_mika_open_screen">Open a ATLAS page</string>
     <string name="tool_mika_open_file">Open a file</string>
     <string name="tool_mika_notify">Send a notification</string>
     <string name="tool_mika_copy">Copy text</string>

@@ -27,9 +27,9 @@ import uuid
 VERSION = "0.1.0"  # pyproject.toml reads its version from here
 API = "/api/v1"
 API_VERSION = 1
-DEFAULT_PACKAGE = "com.kora.agent"
+DEFAULT_PACKAGE = "com.atlas.agent"
 # Stable entry point kept in the APK for the CLI; internal classes behind it may move.
-SCREEN_INSPECT = "com.kora.agent.shell.ScreenInspectMain"
+SCREEN_INSPECT = "com.atlas.agent.shell.ScreenInspectMain"
 SCREEN_ERRORS = {
     "connect_failed": "Another UI automation session is using the phone. Close it and retry.",
     "unsupported": "This Android version does not offer a non-suppressing UI automation connection.",
