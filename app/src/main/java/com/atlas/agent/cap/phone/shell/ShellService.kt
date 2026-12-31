@@ -724,7 +724,7 @@ class ShellService(
         internal const val TAG = "MikaShell"
         internal const val INJECT_EVENTS = "android.permission.INJECT_EVENTS"
         internal const val MAX_TASKS = 100
-        internal const val TAP_MS = 50L
+        internal const val TAP_MS = 35L
         // injectStroke 一笔的上限:点数、从按下到抬起的毫秒数
         internal const val STROKE_MAX_POINTS = 1_024
         internal const val STROKE_MAX_MS = 10_000L

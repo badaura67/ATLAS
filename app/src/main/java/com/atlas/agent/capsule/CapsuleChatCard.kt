@@ -78,7 +78,7 @@ internal fun ChatCard(
     CardFrame(height) {
         if (r == null) IdleHeader(card, actions, handle)
         else Header(
-            ScreenCopy.plain(thread?.title ?: r.run.goal).ifBlank { "ATLAS" },
+            ScreenCopy.plain(thread?.title ?: r.run.goal).ifBlank { "Atlas" },
             listOfNotNull(CapsuleCards.status(r.kind), elapsed(r.startedAt)).joinToString(" · "),
             actions, handle,
         )

@@ -132,7 +132,7 @@ class GesturePacing(private val random: Random?, val limits: Limits = Limits()) 
 
     companion object {
         /** 不加节奏时点按按住的时长。 */
-        const val TAP_MS = 50L
+        const val TAP_MS = 35L
 
         /** 弧线拆成这么多小段再按时间取点。 */
         private const val CURVE_SEGMENTS = 32

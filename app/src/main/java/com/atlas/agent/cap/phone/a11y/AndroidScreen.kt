@@ -83,7 +83,7 @@ class AndroidScreen(
     /** App 此刻在用户手上(接管中):这时主屏上开出什么都是用户的事,不去挪。 */
     internal val handedOver: () -> Boolean = { false },
     /** 手势的节奏:落指前的停顿、按住时长、落点偏差、滑动的弧线和快慢(见 [GesturePacing])。 */
-    internal val pacing: GesturePacing = GesturePacing.human(),
+    internal val pacing: GesturePacing = GesturePacing.Instant,
     /** 在这个包名的 App 里打字的节奏(见 [TypingPacing]);默认一次写入全文。 */
     internal val typing: (String?) -> TypingPacing = { TypingPacing.Instant },
     /** 发出启动之前:要开的是 [packageName](装在 [user] 那份用户里的;null 为本来那份)。任务服务据此先静上,开头就没声。 */
@@ -696,10 +696,10 @@ class AndroidScreen(
             "Call hand_to_user so the user can type in this field."
         val IN_USE_BY_OTHER = ActionResult.Failed(APP_IN_USE_BY_OTHER_TASK)
 
-        const val QUIET_MS = 500L
+        const val QUIET_MS = 300L
 
-        /** 判点击处的小变化时两次取样隔这么久:光标闪烁的半周期约 500 毫秒,这样两次多半落在相反的相位上。 */
-        const val SPOT_SETTLE_MS = 450L
+        /** Local spot settle check interval after a tap (kept short for responsive taps). */
+        const val SPOT_SETTLE_MS = 250L
 
         /** 停留里轻轻滚的那块可滚动内容至少占屏幕这么大。 */
         const val IDLE_MIN_AREA = 0.5
@@ -709,16 +709,16 @@ class AndroidScreen(
 
         /** 停留里轻轻滚一下的时长:够慢,当慢拖,停稳再抬手。 */
         const val IDLE_SCROLL_MS = 900L
-        const val CHECK_CAP_MS = 1_500L
-        const val SECOND_LOOK_QUIET_MS = 300L
-        const val SECOND_LOOK_CAP_MS = 800L
-        const val SETTLE_CAP_MS = 2_000L
-        const val READBACK_QUIET_MS = 200L
-        const val READBACK_CAP_MS = 800L
+        const val CHECK_CAP_MS = 1_000L
+        const val SECOND_LOOK_QUIET_MS = 200L
+        const val SECOND_LOOK_CAP_MS = 550L
+        const val SETTLE_CAP_MS = 1_200L
+        const val READBACK_QUIET_MS = 150L
+        const val READBACK_CAP_MS = 550L
         const val LAUNCH_WAIT_MS = 5_000L
         const val IN_USE_RETRY_MS = 3_000L
         const val IN_USE_POLL_MS = 500L
-        const val POLL_MS = 100L
+        const val POLL_MS = 60L
         /** 设闹钟后等系统的下一个闹钟变,最多这么久、这么久看一次。 */
         const val ALARM_WAIT_MS = 3_000L
         const val ALARM_POLL_MS = 150L

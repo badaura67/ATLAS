@@ -42,12 +42,12 @@ class EventClockTest {
         assertTrue(changed)
         assertEquals(500L, testScheduler.currentTime)
 
-        // 动作校验已安静 400ms,紧随其后的稳定等待只需补齐剩余 100ms,不再冷等整段 500ms
-        assertTrue(clock.awaitQuiet(AndroidScreen.QUIET_MS, 1_500L))
+        // Already quiet for 400ms after change wait; waiting for 500ms only sleeps the remaining 100ms
+        assertTrue(clock.awaitQuiet(500L, 1_500L))
         assertEquals(600L, testScheduler.currentTime)
 
-        // 已满足 500ms 安静时长后再次等待稳定直接返回
-        assertTrue(clock.awaitQuiet(AndroidScreen.QUIET_MS, 1_500L))
+        // Already satisfied 500ms quiet window; returns immediately
+        assertTrue(clock.awaitQuiet(500L, 1_500L))
         assertEquals(600L, testScheduler.currentTime)
     }
 
